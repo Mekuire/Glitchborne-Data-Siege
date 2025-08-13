@@ -1,0 +1,2054 @@
+fileFormatVersion: 2
+guid: e2e73bebd20ece445a74c7b8392862dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4138149666220090477
+    second: Iskin_0
+  - first:
+      213: 952294930973434397
+    second: Iskin_1
+  - first:
+      213: -41956434079580549
+    second: Iskin_2
+  - first:
+      213: 4077704039247931303
+    second: Iskin_3
+  - first:
+      213: 2698374544597891524
+    second: Iskin_4
+  - first:
+      213: 5787685436486755906
+    second: Iskin_5
+  - first:
+      213: 1977779058927894084
+    second: Iskin_6
+  - first:
+      213: 8191853625867972317
+    second: Iskin_7
+  - first:
+      213: 2112832565973203429
+    second: Iskin_8
+  - first:
+      213: -8654250449451169276
+    second: Iskin_9
+  - first:
+      213: -8158921629042378389
+    second: Iskin_10
+  - first:
+      213: 1070957670737059935
+    second: Iskin_11
+  - first:
+      213: -585108569589951175
+    second: Iskin_12
+  - first:
+      213: 5014178993502757136
+    second: Iskin_13
+  - first:
+      213: -7752979215423606983
+    second: Iskin_14
+  - first:
+      213: -7125904546953677180
+    second: Iskin_15
+  - first:
+      213: 343190569018355273
+    second: Iskin_16
+  - first:
+      213: -42495705303670830
+    second: Iskin_17
+  - first:
+      213: 9219122564694051406
+    second: Iskin_18
+  - first:
+      213: 1098684779433428960
+    second: Iskin_19
+  - first:
+      213: 1815770294222535377
+    second: Iskin_20
+  - first:
+      213: 6211586711947548471
+    second: Iskin_21
+  - first:
+      213: -6712386416151362544
+    second: Iskin_22
+  - first:
+      213: 958150113547195074
+    second: Iskin_23
+  - first:
+      213: 2738059061509730952
+    second: Iskin_24
+  - first:
+      213: 2915044130953450077
+    second: Iskin_25
+  - first:
+      213: 920147368282755307
+    second: Iskin_26
+  - first:
+      213: -4853168802806819249
+    second: Iskin_27
+  - first:
+      213: 8548683366337600822
+    second: Iskin_28
+  - first:
+      213: -3795927816356162735
+    second: Iskin_29
+  - first:
+      213: 1048220059407231138
+    second: Iskin_30
+  - first:
+      213: 7403990517706426619
+    second: Iskin_31
+  - first:
+      213: -764755136064710747
+    second: Iskin_32
+  - first:
+      213: -1411029110030474946
+    second: Iskin_33
+  - first:
+      213: -2504329450859916811
+    second: Iskin_34
+  - first:
+      213: 5869547943711158679
+    second: Iskin_35
+  - first:
+      213: 8699647059281520519
+    second: Iskin_36
+  - first:
+      213: -95254793089428211
+    second: Iskin_37
+  - first:
+      213: -5767612107537115065
+    second: Iskin_38
+  - first:
+      213: -7849713788444112942
+    second: Iskin_39
+  - first:
+      213: 3337286608812999797
+    second: Iskin_40
+  - first:
+      213: 1709884265976990210
+    second: Iskin_41
+  - first:
+      213: -3568613193775196953
+    second: Iskin_42
+  - first:
+      213: -2566198723432501248
+    second: Iskin_43
+  - first:
+      213: -4609392467888551927
+    second: Iskin_44
+  - first:
+      213: 6486326969671245587
+    second: Iskin_45
+  - first:
+      213: -9084385779674978289
+    second: Iskin_46
+  - first:
+      213: 2445401468322846252
+    second: Iskin_47
+  - first:
+      213: 4693384812348000812
+    second: Iskin_48
+  - first:
+      213: 4152337052616179785
+    second: Iskin_49
+  - first:
+      213: -3840744748659293904
+    second: Iskin_50
+  - first:
+      213: 3033628656467169321
+    second: Iskin_51
+  - first:
+      213: -8771285868987361522
+    second: Iskin_52
+  - first:
+      213: -8510449763262093490
+    second: Iskin_53
+  - first:
+      213: 5965070950007951903
+    second: Iskin_54
+  - first:
+      213: -8218702704846545820
+    second: Iskin_55
+  - first:
+      213: 1305311864425621410
+    second: Iskin_56
+  - first:
+      213: 448133540326520008
+    second: Iskin_57
+  - first:
+      213: -5223085570728431192
+    second: Iskin_58
+  - first:
+      213: 8716601750019321471
+    second: Iskin_59
+  - first:
+      213: 2057210514054210294
+    second: Iskin_60
+  - first:
+      213: -7057033242567514388
+    second: Iskin_61
+  - first:
+      213: 5679963691744041771
+    second: Iskin_62
+  - first:
+      213: 7801273046463409454
+    second: Iskin_63
+  - first:
+      213: -798696356360185149
+    second: Iskin_64
+  - first:
+      213: 825221919234386841
+    second: Iskin_65
+  - first:
+      213: 8413393244005299668
+    second: Iskin_66
+  - first:
+      213: -4379705915613046175
+    second: Iskin_67
+  - first:
+      213: 7710519866550230712
+    second: Iskin_68
+  - first:
+      213: -6614184617225281245
+    second: Iskin_69
+  - first:
+      213: 5213066581967856521
+    second: Iskin_70
+  - first:
+      213: -2461530890437947942
+    second: Iskin_71
+  - first:
+      213: -7366906825233603179
+    second: Iskin_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iskin_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 383
+        width: 171
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bdc8dadc65296c0800000000000000
+      internalID: -4138149666220090477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 466
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12a31ab13b373d00800000000000000
+      internalID: 952294930973434397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 453
+        width: 61
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef4a278d0fa6ff0800000000000000
+      internalID: -41956434079580549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 479
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a76c86183ae69830800000000000000
+      internalID: 4077704039247931303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_4
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 480
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9b6b90a5d827520800000000000000
+      internalID: 2698374544597891524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 424
+        width: 7
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246ae717d3df15050800000000000000
+      internalID: 5787685436486755906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 412
+        width: 7
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e7a9b439b727b10800000000000000
+      internalID: 1977779058927894084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 370
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde2bdd687f4fa170800000000000000
+      internalID: 8191853625867972317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_8
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 372
+        width: 11
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9b5b4460a425d10800000000000000
+      internalID: 2112832565973203429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_9
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 363
+        width: 76
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ac233811de5e780800000000000000
+      internalID: -8654250449451169276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_10
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 443
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b697da69100b5ce80800000000000000
+      internalID: -8158921629042378389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_11
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 359
+        width: 51
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5023cdc35eccde00800000000000000
+      internalID: 1070957670737059935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 342
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935dd822bd641e7f0800000000000000
+      internalID: -585108569589951175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_13
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 371
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01125f37a31f59540800000000000000
+      internalID: 5014178993502757136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_14
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 391
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f60b90b72e76490800000000000000
+      internalID: -7752979215423606983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_15
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 357
+        width: 10
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4863c77b193bb1d90800000000000000
+      internalID: -7125904546953677180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_16
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 382
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e6a94110243c400800000000000000
+      internalID: 343190569018355273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_17
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 267
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df15e49166096ff0800000000000000
+      internalID: -42495705303670830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 220
+        width: 53
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a8069a027e0ff70800000000000000
+      internalID: 9219122564694051406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_19
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 305
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7024e5cff4f3f00800000000000000
+      internalID: 1098684779433428960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_20
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 311
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da37d45679e23910800000000000000
+      internalID: 1815770294222535377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_21
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 294
+        width: 32
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7379b21443df33650800000000000000
+      internalID: 6211586711947548471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_22
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 344
+        width: 55
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01404264e10d8d2a0800000000000000
+      internalID: -6712386416151362544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_23
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 299
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c21b77a3780c4d00800000000000000
+      internalID: 958150113547195074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_24
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 260
+        width: 12
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882b357a53a8ff520800000000000000
+      internalID: 2738059061509730952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_25
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 267
+        width: 11
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52511a4131547820800000000000000
+      internalID: 2915044130953450077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_26
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 261
+        width: 44
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be01183082505cc00800000000000000
+      internalID: 920147368282755307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_27
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 287
+        width: 11
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4611b1efa416acb0800000000000000
+      internalID: -4853168802806819249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_28
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 286
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dd7d39a3603a670800000000000000
+      internalID: 8548683366337600822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_29
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 235
+        width: 50
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153111143c7225bc0800000000000000
+      internalID: -3795927816356162735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_30
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 235
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8286f17960c8e00800000000000000
+      internalID: 1048220059407231138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_31
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 232
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf88048d52240c660800000000000000
+      internalID: 7403990517706426619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_32
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 212
+        width: 11
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a715be614b0365f0800000000000000
+      internalID: -764755136064710747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_33
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 189
+        width: 12
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31e5e810840b6ce0800000000000000
+      internalID: -1411029110030474946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_34
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 197
+        width: 65
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f112f802a5de3dd0800000000000000
+      internalID: -2504329450859916811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_35
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 227
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7913701b1c2d47150800000000000000
+      internalID: 5869547943711158679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_36
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 184
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7872fbf58ea5bb870800000000000000
+      internalID: 8699647059281520519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_37
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 143
+        width: 39
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0550c635469daef0800000000000000
+      internalID: -95254793089428211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_38
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 216
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7481208a85355ffa0800000000000000
+      internalID: -5767612107537115065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_39
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 143
+        width: 30
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d78d4326e6301390800000000000000
+      internalID: -7849713788444112942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_40
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 195
+        width: 80
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57487ff2d7c605e20800000000000000
+      internalID: 3337286608812999797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_41
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 169
+        width: 11
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a86983eaabab710800000000000000
+      internalID: 1709884265976990210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_42
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 112
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4d144253db97ec0800000000000000
+      internalID: -3568613193775196953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_43
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 116
+        width: 12
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000beba7bd7036cd0800000000000000
+      internalID: -2566198723432501248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_44
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 99
+        width: 83
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9084429d8f52800c0800000000000000
+      internalID: -4609392467888551927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_45
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 136
+        width: 11
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f5a4c4300140a50800000000000000
+      internalID: 6486326969671245587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_46
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 116
+        width: 11
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08ecd7b347cde180800000000000000
+      internalID: -9084385779674978289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_47
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 136
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c261a9cddafcfe120800000000000000
+      internalID: 2445401468322846252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_48
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 98
+        width: 11
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a4736ce90422140800000000000000
+      internalID: 4693384812348000812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_49
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 73
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94041e0ac8010a930800000000000000
+      internalID: 4152337052616179785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_50
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 123
+        width: 84
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031473f000fe2bac0800000000000000
+      internalID: -3840744748659293904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_51
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 97
+        width: 54
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920db21b03d991a20800000000000000
+      internalID: 3033628656467169321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_52
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 68
+        width: 7
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07da9379f1264680800000000000000
+      internalID: -8771285868987361522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_53
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 50
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a4f5d70fc4e980800000000000000
+      internalID: -8510449763262093490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_54
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 26
+        width: 6
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12d93bbc6038c250800000000000000
+      internalID: 5965070950007951903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_55
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 16
+        width: 11
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c541b3f6d41fd80800000000000000
+      internalID: -8218702704846545820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_56
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 47
+        width: 12
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7213099366d1210800000000000000
+      internalID: 1305311864425621410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_57
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 12
+        width: 63
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4b913a417183600800000000000000
+      internalID: 448133540326520008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_58
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 16
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a17345b85fd387b0800000000000000
+      internalID: -5223085570728431192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_59
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 71
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e237eeb1797f870800000000000000
+      internalID: 8716601750019321471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_60
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 71
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2666e101eac8c10800000000000000
+      internalID: 2057210514054210294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_61
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 56
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6e3a8d7a1601e90800000000000000
+      internalID: -7057033242567514388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_62
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 14
+        width: 6
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b158742e843de40800000000000000
+      internalID: 5679963691744041771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_63
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 3
+        width: 7
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2de74ab080b34c60800000000000000
+      internalID: 7801273046463409454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_64
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 0
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca90c345e57ae4f0800000000000000
+      internalID: -798696356360185149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_65
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 35
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99be4dc96f6c37b00800000000000000
+      internalID: 825221919234386841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_66
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 27
+        width: 63
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d57b90549062c470800000000000000
+      internalID: 8413393244005299668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_67
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 3
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a1537aca82833c0800000000000000
+      internalID: -4379705915613046175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_68
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be915f67f4410b60800000000000000
+      internalID: 7710519866550230712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_69
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 3
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3212f635222b534a0800000000000000
+      internalID: -6614184617225281245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_70
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98367a0bf68885840800000000000000
+      internalID: 5213066581967856521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_71
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 2
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add8bc762b2e6ddd0800000000000000
+      internalID: -2461530890437947942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iskin_72
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 6
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595ec84264d73c990800000000000000
+      internalID: -7366906825233603179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iskin_0: -4138149666220090477
+      Iskin_1: 952294930973434397
+      Iskin_10: -8158921629042378389
+      Iskin_11: 1070957670737059935
+      Iskin_12: -585108569589951175
+      Iskin_13: 5014178993502757136
+      Iskin_14: -7752979215423606983
+      Iskin_15: -7125904546953677180
+      Iskin_16: 343190569018355273
+      Iskin_17: -42495705303670830
+      Iskin_18: 9219122564694051406
+      Iskin_19: 1098684779433428960
+      Iskin_2: -41956434079580549
+      Iskin_20: 1815770294222535377
+      Iskin_21: 6211586711947548471
+      Iskin_22: -6712386416151362544
+      Iskin_23: 958150113547195074
+      Iskin_24: 2738059061509730952
+      Iskin_25: 2915044130953450077
+      Iskin_26: 920147368282755307
+      Iskin_27: -4853168802806819249
+      Iskin_28: 8548683366337600822
+      Iskin_29: -3795927816356162735
+      Iskin_3: 4077704039247931303
+      Iskin_30: 1048220059407231138
+      Iskin_31: 7403990517706426619
+      Iskin_32: -764755136064710747
+      Iskin_33: -1411029110030474946
+      Iskin_34: -2504329450859916811
+      Iskin_35: 5869547943711158679
+      Iskin_36: 8699647059281520519
+      Iskin_37: -95254793089428211
+      Iskin_38: -5767612107537115065
+      Iskin_39: -7849713788444112942
+      Iskin_4: 2698374544597891524
+      Iskin_40: 3337286608812999797
+      Iskin_41: 1709884265976990210
+      Iskin_42: -3568613193775196953
+      Iskin_43: -2566198723432501248
+      Iskin_44: -4609392467888551927
+      Iskin_45: 6486326969671245587
+      Iskin_46: -9084385779674978289
+      Iskin_47: 2445401468322846252
+      Iskin_48: 4693384812348000812
+      Iskin_49: 4152337052616179785
+      Iskin_5: 5787685436486755906
+      Iskin_50: -3840744748659293904
+      Iskin_51: 3033628656467169321
+      Iskin_52: -8771285868987361522
+      Iskin_53: -8510449763262093490
+      Iskin_54: 5965070950007951903
+      Iskin_55: -8218702704846545820
+      Iskin_56: 1305311864425621410
+      Iskin_57: 448133540326520008
+      Iskin_58: -5223085570728431192
+      Iskin_59: 8716601750019321471
+      Iskin_6: 1977779058927894084
+      Iskin_60: 2057210514054210294
+      Iskin_61: -7057033242567514388
+      Iskin_62: 5679963691744041771
+      Iskin_63: 7801273046463409454
+      Iskin_64: -798696356360185149
+      Iskin_65: 825221919234386841
+      Iskin_66: 8413393244005299668
+      Iskin_67: -4379705915613046175
+      Iskin_68: 7710519866550230712
+      Iskin_69: -6614184617225281245
+      Iskin_7: 8191853625867972317
+      Iskin_70: 5213066581967856521
+      Iskin_71: -2461530890437947942
+      Iskin_72: -7366906825233603179
+      Iskin_8: 2112832565973203429
+      Iskin_9: -8654250449451169276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

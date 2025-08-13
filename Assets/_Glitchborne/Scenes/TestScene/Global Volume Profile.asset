@@ -1,0 +1,646 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4857990884292722908
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aebac967aa993140ab1982d43b8450a, type: 3}
+  m_Name: GlitchVol
+  m_EditorClassIdentifier: 
+  active: 0
+  _weight:
+    m_OverrideState: 1
+    m_Value: 1
+  _power:
+    m_OverrideState: 1
+    m_Value: 0.114
+  _scale:
+    m_OverrideState: 1
+    m_Value: 0.075
+  _dispersion:
+    m_OverrideState: 1
+    m_Value: 0.021
+  _period:
+    m_OverrideState: 1
+    m_Value: 0.98
+  _color:
+    m_OverrideState: 1
+    m_Value:
+      _grad:
+        serializedVersion: 2
+        key0: {r: 0, g: 0, b: 0, a: 1}
+        key1: {r: 1, g: 0, b: 0, a: 1}
+        key2: {r: 1, g: 0, b: 0, a: 0}
+        key3: {r: 1, g: 1, b: 1, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 31534
+        ctime1: 36931
+        ctime2: 53893
+        ctime3: 57440
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 4
+        m_NumAlphaKeys: 2
+      _pixels:
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0.032700095, g: 0, b: 0, a: 1}
+      - {r: 0.42440534, g: 0, b: 0, a: 1}
+      - {r: 0.81611097, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0.30218098, b: 0.30218098, a: 1}
+      - {r: 1, g: 0.8981875, b: 0.8981875, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+  _chaotic:
+    m_OverrideState: 1
+    m_Value: 0.137
+  _noLockNoise:
+    m_OverrideState: 1
+    m_Value: 1
+  _density:
+    m_OverrideState: 1
+    m_Value: 0.751
+  _lock:
+    m_OverrideState: 0
+    m_Value: 0.553
+  _sharpen:
+    m_OverrideState: 0
+    m_Value: 0.647
+  _crush:
+    m_OverrideState: 0
+    m_Value: 0
+  _grid:
+    m_OverrideState: 0
+    m_Value: 0
+  _bleed:
+    m_OverrideState: 0
+    m_Value:
+      _grad:
+        serializedVersion: 2
+        key0: {r: 0.37, g: 0.29, b: 0.25, a: 0}
+        key1: {r: 1, g: 0.94, b: 0.5, a: 0}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 0
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      _pixels:
+      - {r: 0.37, g: 0.29, b: 0.25, a: 0}
+      - {r: 0.3903226, g: 0.31096774, b: 0.2580645, a: 0}
+      - {r: 0.41064516, g: 0.33193547, b: 0.26612902, a: 0}
+      - {r: 0.43096775, g: 0.35290322, b: 0.27419356, a: 0}
+      - {r: 0.4512903, g: 0.37387097, b: 0.28225806, a: 0}
+      - {r: 0.4716129, g: 0.3948387, b: 0.29032257, a: 0}
+      - {r: 0.4919355, g: 0.4158064, b: 0.2983871, a: 0}
+      - {r: 0.51225805, g: 0.4367742, b: 0.30645162, a: 0}
+      - {r: 0.5325806, g: 0.45774192, b: 0.31451613, a: 0}
+      - {r: 0.55290323, g: 0.47870964, b: 0.32258064, a: 0}
+      - {r: 0.5732258, g: 0.4996774, b: 0.33064514, a: 0}
+      - {r: 0.5935484, g: 0.52064514, b: 0.33870968, a: 0}
+      - {r: 0.613871, g: 0.54161286, b: 0.3467742, a: 0}
+      - {r: 0.63419354, g: 0.5625806, b: 0.3548387, a: 0}
+      - {r: 0.6545161, g: 0.58354837, b: 0.36290324, a: 0}
+      - {r: 0.67483866, g: 0.6045161, b: 0.37096775, a: 0}
+      - {r: 0.6951613, g: 0.6254839, b: 0.37903225, a: 0}
+      - {r: 0.7154839, g: 0.6464516, b: 0.38709676, a: 0}
+      - {r: 0.73580647, g: 0.6674193, b: 0.39516127, a: 0}
+      - {r: 0.756129, g: 0.6883871, b: 0.4032258, a: 0}
+      - {r: 0.7764516, g: 0.70935476, b: 0.41129032, a: 0}
+      - {r: 0.7967742, g: 0.7303226, b: 0.41935486, a: 0}
+      - {r: 0.81709677, g: 0.7512903, b: 0.42741936, a: 0}
+      - {r: 0.8374194, g: 0.77225804, b: 0.43548387, a: 0}
+      - {r: 0.85774195, g: 0.79322577, b: 0.44354838, a: 0}
+      - {r: 0.8780645, g: 0.8141935, b: 0.4516129, a: 0}
+      - {r: 0.8983871, g: 0.8351612, b: 0.4596774, a: 0}
+      - {r: 0.9187097, g: 0.85612905, b: 0.46774194, a: 0}
+      - {r: 0.93903226, g: 0.8770968, b: 0.47580644, a: 0}
+      - {r: 0.9593548, g: 0.8980645, b: 0.48387098, a: 0}
+      - {r: 0.9796774, g: 0.9190322, b: 0.4919355, a: 0}
+      - {r: 1, g: 0.93999994, b: 0.5, a: 0}
+  _screen:
+    m_OverrideState: 1
+    m_Value: 0
+  _noLock:
+    m_OverrideState: 0
+    m_Value: 1
+--- !u!114 &-4144335303445327321
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2303f781f6c04e428d9eb352fa4be37e, type: 3}
+  m_Name: OutlineVol
+  m_EditorClassIdentifier: 
+  active: 0
+  m_Sensitive:
+    m_OverrideState: 1
+    m_Value: 0.096
+  m_Thickness:
+    m_OverrideState: 1
+    m_Value: 1
+  m_Color:
+    m_OverrideState: 1
+    m_Value:
+      _grad:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 64533
+        ctime2: 65535
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 3
+        m_NumAlphaKeys: 2
+      _pixels:
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+  m_Fill:
+    m_OverrideState: 0
+    m_Value: {r: 1, g: 1, b: 1, a: 0}
+  m_Adaptive:
+    m_OverrideState: 1
+    m_Value: 1
+  m_Sharp:
+    m_OverrideState: 1
+    m_Value: 1
+  m_Remap:
+    m_OverrideState: 0
+    m_Value: 0
+  m_Mode:
+    m_OverrideState: 1
+    m_Value: 2
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: Global Volume Profile
+  m_EditorClassIdentifier: 
+  components:
+  - {fileID: -4857990884292722908}
+  - {fileID: 6287438388884054004}
+  - {fileID: 8372279886647398611}
+  - {fileID: 7051897175300599}
+  - {fileID: -4144335303445327321}
+--- !u!114 &7051897175300599
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e3b43e232564d52b710c4bdc0cd6e42, type: 3}
+  m_Name: ColorMapVol
+  m_EditorClassIdentifier: 
+  active: 0
+  m_Weight:
+    m_OverrideState: 1
+    m_Value: 1
+  m_Gradient:
+    m_OverrideState: 1
+    m_Value:
+      _grad:
+        serializedVersion: 2
+        key0: {r: 0, g: 0, b: 0, a: 1}
+        key1: {r: 0, g: 0, b: 0, a: 1}
+        key2: {r: 1, g: 0, b: 0, a: 0}
+        key3: {r: 1, g: 0, b: 0, a: 0}
+        key4: {r: 1, g: 1, b: 1, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 3007
+        ctime2: 4549
+        ctime3: 10871
+        ctime4: 11488
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 5
+        m_NumAlphaKeys: 2
+      _pixels:
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0, g: 0, b: 0, a: 1}
+      - {r: 0.7918706, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 0, b: 0, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+  m_Mask:
+    m_OverrideState: 0
+    m_Value: {x: 0, y: 1}
+  m_Palette:
+    m_OverrideState: 0
+    m_Value: {fileID: 0}
+  m_Impact:
+    m_OverrideState: 0
+    m_Value:
+      _curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      _pixels:
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0, g: 0, b: 0, a: 0}
+--- !u!114 &6287438388884054004
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03592b0b6d784e6da6ea74233ca33d52, type: 3}
+  m_Name: GrainVol
+  m_EditorClassIdentifier: 
+  active: 0
+  m_Grain:
+    m_OverrideState: 1
+    m_Value: 1.64
+  m_Response:
+    m_OverrideState: 1
+    m_Value:
+      _curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 0.56936646
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      _pixels:
+      - {r: 0, g: 0, b: 0, a: 0}
+      - {r: 0.0017391946, g: 0.0017391946, b: 0.0017391946, a: 0.0017391946}
+      - {r: 0.006803882, g: 0.006803882, b: 0.006803882, a: 0.006803882}
+      - {r: 0.014964718, g: 0.014964718, b: 0.014964718, a: 0.014964718}
+      - {r: 0.025992358, g: 0.025992358, b: 0.025992358, a: 0.025992358}
+      - {r: 0.03965746, g: 0.03965746, b: 0.03965746, a: 0.03965746}
+      - {r: 0.05573068, g: 0.05573068, b: 0.05573068, a: 0.05573068}
+      - {r: 0.073982656, g: 0.073982656, b: 0.073982656, a: 0.073982656}
+      - {r: 0.09418407, g: 0.09418407, b: 0.09418407, a: 0.09418407}
+      - {r: 0.116105564, g: 0.116105564, b: 0.116105564, a: 0.116105564}
+      - {r: 0.13951781, g: 0.13951781, b: 0.13951781, a: 0.13951781}
+      - {r: 0.16419142, g: 0.16419142, b: 0.16419142, a: 0.16419142}
+      - {r: 0.1898971, g: 0.1898971, b: 0.1898971, a: 0.1898971}
+      - {r: 0.2164055, g: 0.2164055, b: 0.2164055, a: 0.2164055}
+      - {r: 0.24348722, g: 0.24348722, b: 0.24348722, a: 0.24348722}
+      - {r: 0.270913, g: 0.270913, b: 0.270913, a: 0.270913}
+      - {r: 0.29845345, g: 0.29845345, b: 0.29845345, a: 0.29845345}
+      - {r: 0.32587922, g: 0.32587922, b: 0.32587922, a: 0.32587922}
+      - {r: 0.3529609, g: 0.3529609, b: 0.3529609, a: 0.3529609}
+      - {r: 0.37946934, g: 0.37946934, b: 0.37946934, a: 0.37946934}
+      - {r: 0.40517503, g: 0.40517503, b: 0.40517503, a: 0.40517503}
+      - {r: 0.42984864, g: 0.42984864, b: 0.42984864, a: 0.42984864}
+      - {r: 0.45326084, g: 0.45326084, b: 0.45326084, a: 0.45326084}
+      - {r: 0.4751824, g: 0.4751824, b: 0.4751824, a: 0.4751824}
+      - {r: 0.49538377, g: 0.49538377, b: 0.49538377, a: 0.49538377}
+      - {r: 0.51363575, g: 0.51363575, b: 0.51363575, a: 0.51363575}
+      - {r: 0.529709, g: 0.529709, b: 0.529709, a: 0.529709}
+      - {r: 0.54337406, g: 0.54337406, b: 0.54337406, a: 0.54337406}
+      - {r: 0.55440176, g: 0.55440176, b: 0.55440176, a: 0.55440176}
+      - {r: 0.5625626, g: 0.5625626, b: 0.5625626, a: 0.5625626}
+      - {r: 0.5676273, g: 0.5676273, b: 0.5676273, a: 0.5676273}
+      - {r: 0.56936646, g: 0.56936646, b: 0.56936646, a: 0.56936646}
+  m_Brightness:
+    m_OverrideState: 1
+    m_Value: 0.38
+  m_Hue:
+    m_OverrideState: 1
+    m_Value: 0.61
+  m_Saturation:
+    m_OverrideState: 1
+    m_Value: 0.56
+  m_GainTex:
+    m_OverrideState: 1
+    m_Value: 6
+  m_Alpha:
+    m_OverrideState: 0
+    m_Value: 1
+  m_Color:
+    m_OverrideState: 0
+    m_Value: {r: 1, g: 1, b: 1, a: 0}
+  m_Fps:
+    m_OverrideState: 0
+    m_Value: 60
+  m_Scale:
+    m_OverrideState: 0
+    m_Value: 0
+  m_Texture:
+    m_OverrideState: 0
+    m_Value: {fileID: 0}
+--- !u!114 &8372279886647398611
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f87d2427ed3459e8c4345aacc689427, type: 3}
+  m_Name: BlurVol
+  m_EditorClassIdentifier: 
+  active: 0
+  m_Radius:
+    m_OverrideState: 1
+    m_Value: 0.053
+  m_Radial:
+    m_OverrideState: 0
+    m_Value: 0.072
+  m_Samples:
+    m_OverrideState: 0
+    m_Value: 8
+  m_Aspect:
+    m_OverrideState: 0
+    m_Value: -0.38
+  m_Angle:
+    m_OverrideState: 0
+    m_Value: 94
+  m_Adaptive:
+    m_OverrideState: 0
+    m_Value:
+      _curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      _pixels:
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
+      - {r: 1, g: 1, b: 1, a: 1}
